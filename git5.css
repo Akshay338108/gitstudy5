@@ -1,0 +1,42 @@
+.main{
+    width: 100%;
+    height: 700px;
+    background-image: url(https://i0.wp.com/picjumbo.com/wp-content/uploads/red-and-blue-pillars-wallpaper-abstract-background-free-image.jpeg?w=600&quality=80);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.one{
+    width: 100%;
+    height: 100px;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+}
+h3{
+    color: white;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    text-decoration-thickness: 500px;
+    text-shadow: 10px 10px 12px ;
+    &:hover{
+        color: white;
+         transform: scale(1.1);
+        text-shadow: 0 0 20px rgb(157, 255, 0);
+    }
+
+}
+.parent{
+    width: 80px;
+    height: 56px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-shadow: 8px 8px 10px lightgreen;
+}
+p{
+    color: whitesmoke;
+    align-items:center ;
+}
+ 
